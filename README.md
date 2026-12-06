@@ -1,5 +1,7 @@
 # Holub’s periodicity-forcing problem
 
+**Revised paper (December 2026):** [clean/manuscript.pdf](clean/manuscript.pdf) — a short version that proves `aabbaba` is periodicity forcing and classifies the words `b a^j b a^k b`. [frontier.py](frontier.py) lists the shortest words `a^i bb a^k b a^l` whose status is still open (shortest: `bbaaabaaaaaaa`, length 13). The longer manuscript below is the earlier draft.
+
 **Yes.** Every solution of `XXYYXYX = UUVVUVU` either has `X = U` and `Y = V`, or all four words commute pairwise. This holds for every alphabet, even with empty words and without the length inequalities. In the second case with unequal corresponding lengths, choosing one arbitrary block of length equal to the gcd of the four lengths describes all solutions.
 
 Start with the [paper](manuscript.pdf). Section 2 contains the proof and alignment diagram. [Editable LaTeX](manuscript.tex), the Lean proofs [Holub.lean](Holub.lean) and [Case1001.lean](Case1001.lean) are included.
